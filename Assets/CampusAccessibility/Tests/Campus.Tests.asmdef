@@ -1,0 +1,14 @@
+{
+  "name": "Campus.Tests",
+  "references": [
+    "Campus.Runtime",
+    "GaussianSplatting"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "defineConstraints": [
+    "UNITY_INCLUDE_TESTS"
+  ],
+  "autoReferenced": false
+}

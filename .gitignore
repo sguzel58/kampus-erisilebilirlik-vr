@@ -1,0 +1,30 @@
+# Unity'nin yeniden ürettiği klasörler
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild/
+/[Bb]uilds/
+/[Mm]emoryCaptures/
+*.csproj
+*.sln
+*.unityproj
+*.pidb
+*.booproj
+*.user
+*.userprefs
+.vs/
+.vscode/
+*.tmp
+
+# Yerel araçlar, indirilenler, ham veri (çok büyük; gerekirse ayrıca paylaşılır)
+/.work/
+/Survey/
+/Verification/
+*.zip
+crashlytics-build.properties
+
+# Brush önbelleği
+/target/
+
